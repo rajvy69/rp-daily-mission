@@ -8,126 +8,133 @@
 header{background:linear-gradient(135deg,#6B0F2A,#8E1A3A);color:#fff;padding:18px;text-align:center;border-radius:0 0 20px 20px;position:sticky;top:0;z-index:10}
 header h1{margin:0;font-size:24px;letter-spacing:.5px}header h1 span{color:#FFD700}
 .progress{background:#fff;margin:12px;border-radius:14px;padding:12px;box-shadow:0 2px 8px rgba(0,0,0,.08)}.bar{height:10px;background:#eee;border-radius:10px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#6B0F2A,#FFB703);width:0%}
-.tabs{display:flex;gap:6px;padding:0 12px;overflow:auto}.tabs button{flex:1;white-space:nowrap;padding:10px;border:none;border-radius:10px;font-weight:800;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.1)}.tabs button.on{background:#6B0F2A;color:#fff}
-.add{background:#fff;margin:12px;border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px}.add input,.add select,.add textarea{padding:12px;border:2px solid #E8D5D5;border-radius:10px;width:100%;font-size:15px}.row{display:flex;gap:8px}.row>*{flex:1}.add button{background:#6B0F2A;color:#fff;border:none;padding:13px;border-radius:10px;font-weight:900;font-size:16px}
-.quick{display:flex;gap:6px;flex-wrap:wrap}.quick button{background:#FFF0D5;border:1.5px solid #FFB703;padding:7px 10px;border-radius:20px;font-weight:700;font-size:12px;cursor:pointer}
+.tabs{display:flex;gap:6px;padding:0 12px;overflow:auto}.tabs button{flex:1;white-space:nowrap;padding:10px;border:none;border-radius:10px;font-weight:800;background:#fff;color:#111;box-shadow:0 1px 4px rgba(0,0,0,.1)}.tabs button.on{background:#6B0F2A;color:#fff}
+/* FIXED: All inputs/selects pure black visible text */
+.add{background:#fff;margin:12px;border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px}.add input,.add select,.add textarea{padding:12px;border:2px solid #6B0F2A;border-radius:10px;width:100%;font-size:15px;color:#000!important;background:#fff!important;font-weight:600}.add select option{color:#000;background:#fff;font-size:15px;padding:10px}.add select optgroup{color:#6B0F2A;background:#FFF0D5;font-weight:900;font-size:14px}
+.row{display:flex;gap:8px}.row>*{flex:1}.add button{background:#6B0F2A;color:#fff;border:none;padding:13px;border-radius:10px;font-weight:900;font-size:16px}
+/* FIXED: Quick buttons - Dark + White visible text */
+.quick{display:flex;gap:8px;flex-wrap:wrap}.quick button{background:#6B0F2A!important;color:#fff!important;border:none!important;padding:9px 13px;border-radius:20px;font-weight:800;font-size:13px;cursor:pointer;box-shadow:0 2px 5px rgba(0,0,0,.2)}
+.quick button:nth-child(2){background:#1E9E62!important}.quick button:nth-child(3){background:#FF8C00!important}.quick button:nth-child(4){background:#0066CC!important}.quick button:nth-child(5){background:#7A00CC!important}
 .list{padding:12px}.card{background:#fff;border-radius:12px;padding:12px;margin-bottom:8px;display:flex;gap:10px;border-left:5px solid #6B0F2A;box-shadow:0 1px 5px rgba(0,0,0,.07)}.card.done{opacity:.6;border-left-color:#1E9E62}.card.high{border-left-color:#FF8C00}.card.pinned{border:2px solid #FFD700;background:#FFFEF0}
-.tick{width:34px;height:34px;border-radius:50%;border:2px solid #6B0F2A;background:#fff;font-size:18px;cursor:pointer}.card.done .tick{background:#1E9E62;color:#fff;border-color:#1E9E62}
-.icobtn{border:none;background:#eee;padding:6px 8px;border-radius:8px;cursor:pointer}.badge{display:inline-block;padding:2px 7px;border-radius:20px;font-size:11px;font-weight:700;background:#FFE9B0}
-.bottom{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:2px solid #6B0F2A;display:flex;gap:6px;padding:10px}.bottom button{flex:1;padding:10px;border-radius:10px;border:none;font-weight:800}.b1{background:#6B0F2A;color:#fff}.b2{background:#FFE9B0}
-.modal{position:fixed;inset:0;background:rgba(0,0,0,.78);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}.modal>div{background:#fff;width:100%;border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:10px}.modal input,.modal select,.modal textarea{padding:11px;border:2px solid #ddd;border-radius:10px;width:100%}
+.tick{width:34px;height:34px;border-radius:50%;border:2px solid #6B0F2A;background:#fff;font-size:18px;cursor:pointer;color:#000}.card.done .tick{background:#1E9E62;color:#fff;border-color:#1E9E62}
+.icobtn{border:none;background:#eee;padding:6px 8px;border-radius:8px;cursor:pointer;color:#000}.badge{display:inline-block;padding:2px 7px;border-radius:20px;font-size:11px;font-weight:700;background:#FFE9B0;color:#000}
+.bottom{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:2px solid #6B0F2A;display:flex;gap:6px;padding:10px}.bottom button{flex:1;padding:10px;border-radius:10px;border:none;font-weight:800}.b1{background:#6B0F2A;color:#fff}.b2{background:#FFE9B0;color:#000}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.78);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}.modal>div{background:#fff;width:100%;border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:10px}.modal input,.modal select,.modal textarea{padding:11px;border:2px solid #6B0F2A;border-radius:10px;width:100%;color:#000;background:#fff}
 .reminderBox{background:#6B0F2A;color:#fff;margin:12px;border-radius:14px;padding:12px;display:flex;justify-content:space-between;align-items:center}
 .switch{width:48px;height:26px;background:#ccc;border-radius:20px;position:relative;cursor:pointer;flex-shrink:0}.switch.on{background:#1E9E62}.switch:after{content:'';position:absolute;width:22px;height:22px;background:#fff;border-radius:50%;top:2px;left:2px}.switch.on:after{left:24px}
 label{font-size:12px;font-weight:800;color:#6B0F2A}
-.autoBox{background:#E8FFE8;border:1px solid #1E9E62;margin:12px;border-radius:12px;padding:10px;font-size:13px;font-weight:700}
-.remNext{background:#FFF3CD;border:1px solid #FFB703;margin:0 12px;border-radius:12px;padding:10px;font-size:13px;font-weight:700}
-.dateHint{font-size:11px;color:#888;margin-top:-4px}
+.autoBox{background:#E8FFE8;border:1px solid #1E9E62;margin:12px;border-radius:12px;padding:10px;font-size:13px;font-weight:700;color:#000}
+.remNext{background:#FFF3CD;border:1px solid #FFB703;margin:0 12px;border-radius:12px;padding:10px;font-size:13px;font-weight:700;color:#000}
+.dateHint{font-size:11px;color:#555;margin-top:-4px}
+.langToggle{background:#FFD700!important;color:#000!important;border:none;padding:8px 12px;border-radius:20px;font-weight:900;font-size:12px}
 </style>
 </head>
 <body>
-<header><h1><span>RP</span> Daily Mission</h1></header>
-<div class="progress"><div style="display:flex;justify-content:space-between"><b id="pText"></b><b id="pPer"></b></div><div class="bar" style="margin-top:8px"><i id="pBar"></i></div><div id="todayDate" style="font-size:12px;color:#666;margin-top:6px"></div></div>
-<div class="reminderBox"><div><b>🤖 Auto Reminder System</b><br><small id="masterStatus">AUTO ON Hai</small></div><div class="switch on" id="masterSwitch" onclick="toggleMaster()"></div></div>
+<header><h1><span>RP</span> Daily Mission</h1><div style="margin-top:8px"><button class="langToggle" onclick="toggleLang()" id="langBtn">🌐 Hindi / English</button></div></header>
+<div class="progress"><div style="display:flex;justify-content:space-between"><b id="pText"></b><b id="pPer"></b></div><div class="bar" style="margin-top:8px"><i id="pBar"></i></div><div id="todayDate" style="font-size:12px;color:#333;margin-top:6px"></div></div>
+<div class="reminderBox"><div><b>🤖 Auto Reminder System / ऑटो रिमाइंडर</b><br><small id="masterStatus">AUTO ON Hai / AUTO ON है</small></div><div class="switch on" id="masterSwitch" onclick="toggleMaster()"></div></div>
 <div class="remNext" id="nextReminder">⏰ Loading...</div>
 <div class="autoBox" id="autoMsg">🤖 Auto Check Chal Raha Hai...</div>
 <div id="overdueBox"></div>
-<div class="tabs"><button id="tToday" class="on" onclick="setTab('today')">📋 Today</button><button id="tTom" onclick="setTab('tomorrow')">🌅 Tomorrow</button><button id="tUp" onclick="setTab('upcoming')">📅 Upcoming</button><button id="tAll" onclick="setTab('all')">📚 All</button></div>
+<div class="tabs"><button id="tToday" class="on" onclick="setTab('today')">📋 Today / आज</button><button id="tTom" onclick="setTab('tomorrow')">🌅 Tomorrow / कल</button><button id="tUp" onclick="setTab('upcoming')">📅 Upcoming / आने वाले</button><button id="tAll" onclick="setTab('all')">📚 All / सभी</button></div>
 <div class="add">
-<label>1️⃣ KAAM SELECT KARO - AUTO CATEGORY + PRIORITY</label>
+<label>1️⃣ SELECT WORK / KAAM CHUNO — काम चुनो</label>
 <select id="workDrop" onchange="onWorkChange()">
-<option value="">👇 Kaam Chuno...</option>
-<optgroup label="☀️ KSHITIJ SOLAR">
-<option value="Site Visit Karna Hai|Kshitij Solar|high">📍 Site Visit Karna Hai</option>
-<option value="Site Survey / Measurement|Kshitij Solar|high">📐 Site Survey / Measurement</option>
-<option value="Solar Panel Installation|Kshitij Solar|high">☀️ Solar Panel Installation</option>
-<option value="Inverter Installation|Kshitij Solar|high">🔌 Inverter Installation</option>
-<option value="Structure Fitting|Kshitij Solar|high">🔧 Structure Fitting</option>
-<option value="Wiring / Earthing Kaam|Kshitij Solar|normal">⚡ Wiring / Earthing Kaam</option>
-<option value="Net Metering Apply Karna|Kshitij Solar|normal">📄 Net Metering Apply Karna</option>
-<option value="Panel Cleaning / Service|Kshitij Solar|normal">🧹 Panel Cleaning / Service</option>
-<option value="Material Lana Hai|Kshitij Solar|normal">🚚 Material Lana Hai</option>
-<option value="Labour / Team Ko Bhejna Hai|Kshitij Solar|normal">👷 Labour / Team Ko Bhejna Hai</option>
+<option value="">👇 Select Work / Kaam Chuno...</option>
+<optgroup label="☀️ KSHITIJ SOLAR / क्षितिज सोलर">
+<option value="Site Visit Karna Hai|Kshitij Solar|high">📍 Site Visit / साइट विजिट करना है</option>
+<option value="Site Survey / Measurement|Kshitij Solar|high">📐 Site Survey / साइट सर्वे - नाप</option>
+<option value="Solar Panel Installation|Kshitij Solar|high">☀️ Solar Panel Installation / पैनल लगाना है</option>
+<option value="Inverter Installation|Kshitij Solar|high">🔌 Inverter Installation / इन्वर्टर लगाना है</option>
+<option value="Structure Fitting|Kshitij Solar|high">🔧 Structure Fitting / स्ट्रक्चर फिटिंग</option>
+<option value="Wiring / Earthing Kaam|Kshitij Solar|normal">⚡ Wiring / Earthing / वायरिंग - अर्थिंग</option>
+<option value="Net Metering Apply Karna|Kshitij Solar|normal">📄 Net Metering / नेट मीटरिंग अप्लाई</option>
+<option value="Panel Cleaning / Service|Kshitij Solar|normal">🧹 Panel Cleaning / पैनल सफाई - सर्विस</option>
+<option value="Material Lana Hai|Kshitij Solar|normal">🚚 Bring Material / मटेरियल लाना है</option>
+<option value="Labour / Team Ko Bhejna Hai|Kshitij Solar|normal">👷 Send Team / टीम को भेजना है</option>
 </optgroup>
-<optgroup label="💼 BUSINESS">
-<option value="New Client Se Milna Hai|Business|high">🤝 New Client Se Milna Hai</option>
-<option value="Quotation Bhejna Hai|Business|normal">📋 Quotation Bhejna Hai</option>
-<option value="Proposal Banana Hai|Business|normal">📝 Proposal Banana Hai</option>
-<option value="Client Ko Call Karna Hai|Business|normal">📞 Client Ko Call Karna Hai</option>
-<option value="Follow-up Call Karna Hai|Business|normal">📞 Follow-up Call Karna Hai</option>
-<option value="Deal Final Karni Hai|Business|high">✅ Deal Final Karni Hai</option>
-<option value="Shop / Office Ka Kaam|Business|normal">🏢 Shop / Office Ka Kaam</option>
-<option value="Marketing / Poster Banana Hai|Business|normal">📣 Marketing / Poster Banana Hai</option>
+<optgroup label="💼 BUSINESS / बिज़नेस">
+<option value="New Client Se Milna Hai|Business|high">🤝 Meet New Client / नए क्लाइंट से मिलना है</option>
+<option value="Quotation Bhejna Hai|Business|normal">📋 Send Quotation / कोटेशन भेजना है</option>
+<option value="Proposal Banana Hai|Business|normal">📝 Make Proposal / प्रपोजल बनाना है</option>
+<option value="Client Ko Call Karna Hai|Business|normal">📞 Call Client / क्लाइंट को कॉल करना है</option>
+<option value="Follow-up Call Karna Hai|Business|normal">📞 Follow-up Call / फॉलो-अप कॉल करना है</option>
+<option value="Deal Final Karni Hai|Business|high">✅ Finalize Deal / डील फाइनल करनी है</option>
+<option value="Shop / Office Ka Kaam|Business|normal">🏢 Shop / Office Work / दुकान - ऑफिस काम</option>
+<option value="Marketing / Poster Banana Hai|Business|normal">📣 Marketing / मार्केटिंग - पोस्टर</option>
 </optgroup>
-<optgroup label="💰 PAYMENT">
-<option value="Payment Collect Karna Hai|Payment|high">💰 Payment Collect Karna Hai</option>
-<option value="Advance Lena Hai|Payment|high">💵 Advance Lena Hai</option>
-<option value="Bill / Invoice Banana Hai|Payment|normal">🧾 Bill / Invoice Banana Hai</option>
-<option value="Udhaar Wapas Lena Hai|Payment|high">💸 Udhaar Wapas Lena Hai</option>
-<option value="Supplier Ko Payment Dena Hai|Payment|high">💳 Supplier Ko Payment Dena Hai</option>
-<option value="GST / Account Ka Kaam|Payment|normal">📊 GST / Account Ka Kaam</option>
+<optgroup label="💰 PAYMENT / पेमेंट">
+<option value="Payment Collect Karna Hai|Payment|high">💰 Collect Payment / पेमेंट लेना है</option>
+<option value="Advance Lena Hai|Payment|high">💵 Take Advance / एडवांस लेना है</option>
+<option value="Bill / Invoice Banana Hai|Payment|normal">🧾 Make Bill / बिल - इनवॉइस बनाना है</option>
+<option value="Udhaar Wapas Lena Hai|Payment|high">💸 Recover Udhaar / उधार वापस लेना है</option>
+<option value="Supplier Ko Payment Dena Hai|Payment|high">💳 Pay Supplier / सप्लायर को पेमेंट देना है</option>
+<option value="GST / Account Ka Kaam|Payment|normal">📊 GST / Account / जीएसटी - हिसाब</option>
 </optgroup>
-<optgroup label="🤝 MEETING">
-<option value="Meeting Karni Hai|Meeting|high">🤝 Meeting Karni Hai</option>
-<option value="Team Ko Kaam Samjhana|Meeting|normal">👥 Team Ko Kaam Samjhana</option>
-<option value="Team Ki Attendance Lena|Meeting|normal">📋 Team Ki Attendance Lena</option>
-<option value="Office File Ka Kaam|Meeting|normal">📁 Office File Ka Kaam</option>
-<option value="Email / Message Ka Jawab Dena|Meeting|normal">📧 Email / Message Ka Jawab Dena</option>
+<optgroup label="🤝 MEETING / मीटिंग">
+<option value="Meeting Karni Hai|Meeting|high">🤝 Meeting / मीटिंग करनी है</option>
+<option value="Team Ko Kaam Samjhana|Meeting|normal">👥 Explain Work to Team / टीम को काम समझाना है</option>
+<option value="Team Ki Attendance Lena|Meeting|normal">📋 Team Attendance / टीम हाज़िरी लेनी है</option>
+<option value="Office File Ka Kaam|Meeting|normal">📁 Office File Work / ऑफिस फाइल काम</option>
+<option value="Email / Message Ka Jawab Dena|Meeting|normal">📧 Reply Email / ईमेल - मैसेज जवाब</option>
 </optgroup>
-<optgroup label="👨‍👩‍👦 FAMILY">
-<option value="Bachhon Ko School Chhodna / Lana|Family|high">🎒 Bachhon Ko School Chhodna / Lana</option>
-<option value="Family Ke Sath Time Bitana|Family|normal">❤️ Family Ke Sath Time Bitana</option>
-<option value="Ghar Ka Saman Lana Hai|Family|normal">🛒 Ghar Ka Saman Lana Hai</option>
-<option value="Ghar Ka Repair Karwana Hai|Family|normal">🏠 Ghar Ka Repair Karwana Hai</option>
-<option value="Rishtedar Se Milna Hai|Family|normal">👪 Rishtedar Se Milna Hai</option>
-<option value="Shaadi / Function Me Jana Hai|Family|high">💐 Shaadi / Function Me Jana Hai</option>
-<option value="Bachhon Ki Fees Jama Karni Hai|Family|high">📚 Bachhon Ki Fees Jama Karni Hai</option>
-<option value="Mummy Papa Ko Call Karna Hai|Family|normal">📞 Mummy Papa Ko Call Karna Hai</option>
+<optgroup label="👨‍👩‍👦 FAMILY / परिवार">
+<option value="Bachhon Ko School Chhodna / Lana|Family|high">🎒 School Drop / Pickup / बच्चों को स्कूल छोड़ना - लाना है</option>
+<option value="Family Ke Sath Time Bitana|Family|normal">❤️ Family Time / परिवार के साथ समय</option>
+<option value="Ghar Ka Saman Lana Hai|Family|normal">🛒 Home Shopping / घर का सामान लाना है</option>
+<option value="Ghar Ka Repair Karwana Hai|Family|normal">🏠 Home Repair / घर की मरम्मत</option>
+<option value="Rishtedar Se Milna Hai|Family|normal">👪 Meet Relative / रिश्तेदार से मिलना है</option>
+<option value="Shaadi / Function Me Jana Hai|Family|high">💐 Wedding / Function / शादी - फंक्शन में जाना है</option>
+<option value="Bachhon Ki Fees Jama Karni Hai|Family|high">📚 School Fees / बच्चों की फीस जमा करनी है</option>
+<option value="Mummy Papa Ko Call Karna Hai|Family|normal">📞 Call Parents / मम्मी पापा को कॉल करना है</option>
 </optgroup>
-<optgroup label="🧑 PERSONAL">
-<option value="Bank Ka Kaam|Personal|normal">🏦 Bank Ka Kaam</option>
-<option value="Aadhar / PAN / Document Ka Kaam|Personal|high">🪪 Aadhar / PAN / Document Ka Kaam</option>
-<option value="Bike / Car Service Karwani Hai|Personal|normal">🏍️ Bike / Car Service Karwani Hai</option>
-<option value="Kapde / Shopping Karni Hai|Personal|normal">👕 Kapde / Shopping Karni Hai</option>
-<option value="Doctor Ke Paas Jana Hai|Personal|high">🩺 Doctor Ke Paas Jana Hai</option>
-<option value="Mandir Jana Hai|Personal|normal">🛕 Mandir Jana Hai</option>
-<option value="Exercise / Walk Karna Hai|Personal|normal">🚶 Exercise / Walk Karna Hai</option>
+<optgroup label="🧑 PERSONAL / व्यक्तिगत">
+<option value="Bank Ka Kaam|Personal|normal">🏦 Bank Work / बैंक का काम</option>
+<option value="Aadhar / PAN / Document Ka Kaam|Personal|high">🪪 Aadhar / PAN / Document / आधार - पैन - डॉक्यूमेंट</option>
+<option value="Bike / Car Service Karwani Hai|Personal|normal">🏍️ Bike / Car Service / बाइक - कार सर्विस</option>
+<option value="Kapde / Shopping Karni Hai|Personal|normal">👕 Clothes / Shopping / कपड़े - शॉपिंग</option>
+<option value="Doctor Ke Paas Jana Hai|Personal|high">🩺 Visit Doctor / डॉक्टर के पास जाना है</option>
+<option value="Mandir Jana Hai|Personal|normal">🛕 Visit Temple / मंदिर जाना है</option>
+<option value="Exercise / Walk Karna Hai|Personal|normal">🚶 Exercise / Walk / एक्सरसाइज - वॉक</option>
 </optgroup>
-<option value="CUSTOM">✍️ Apna Kaam Likho (Custom)...</option>
+<option value="CUSTOM">✍️ Write Your Own / अपना काम लिखो (Custom)...</option>
 </select>
+<!-- VISIBLE QUICK BUTTONS -->
 <div class="quick">
 <button onclick="quickFill('Site Visit Karna Hai','Kshitij Solar')">📍 Site Visit</button>
 <button onclick="quickFill('Payment Collect Karna Hai','Payment')">💰 Payment</button>
-<button onclick="quickFill('Client Ko Call Karna Hai','Business')">📞 Call</button>
+<button onclick="quickFill('Client Ko Call Karna Hai','Business')">📞 Call Client</button>
 <button onclick="quickFill('Bachhon Ko School Chhodna / Lana','Family')">🎒 School</button>
 <button onclick="quickFill('Doctor Ke Paas Jana Hai','Personal')">🩺 Doctor</button>
 </div>
-<label>2️⃣ JAGAH / NAAM (Sirf Ye Likho - Baaki Auto)</label>
-<input id="taskInput" placeholder="e.g. Alambagh, Ram Ji...">
-<label>3️⃣ DATE (DD/MM/YYYY) + TIME - REMINDER AUTO BAJEGA</label>
+<label>2️⃣ PLACE / NAME / जगह - नाम (Sirf Ye Likho / Only This)</label>
+<input id="taskInput" placeholder="e.g. Alambagh, Ram Ji... / जैसे अलमबाग, राम जी...">
+<label>3️⃣ DATE (DD/MM/YYYY) + TIME / तारीख + समय - REMINDER AUTO BAJEGA</label>
 <div class="row">
 <input type="text" id="taskDate" placeholder="DD/MM/YYYY" inputmode="numeric" maxlength="10" oninput="formatDateInput(this)">
 <input type="time" id="taskTime">
 </div>
-<div class="dateHint">👆 Date aise likho: 07/12/2026 — Pehle Din, Fir Mahina, Fir Saal</div>
+<div class="dateHint">👆 Date aise likho / Write like this: 07/12/2026 — Pehle Din / First Day, Fir Mahina / Month, Fir Saal / Year</div>
 <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:4px">
-<button onclick="setDateToday()" style="background:#E8FFE8;border:1px solid #1E9E62;padding:7px 10px;border-radius:20px;font-weight:700;font-size:12px">📅 Aaj</button>
-<button onclick="setDateTomorrow()" style="background:#FFF3CD;border:1px solid #FFB703;padding:7px 10px;border-radius:20px;font-weight:700;font-size:12px">🌅 Kal</button>
-<button onclick="setDateDayAfter()" style="background:#eee;border:1px solid #ccc;padding:7px 10px;border-radius:20px;font-weight:700;font-size:12px">📅 Parso</button>
+<button onclick="setDateToday()" style="background:#1E9E62;color:#fff;border:none;padding:8px 12px;border-radius:20px;font-weight:800;font-size:12px">📅 Today / Aaj</button>
+<button onclick="setDateTomorrow()" style="background:#FF8C00;color:#fff;border:none;padding:8px 12px;border-radius:20px;font-weight:800;font-size:12px">🌅 Tomorrow / Kal</button>
+<button onclick="setDateDayAfter()" style="background:#0066CC;color:#fff;border:none;padding:8px 12px;border-radius:20px;font-weight:800;font-size:12px">📅 Day After / Parso</button>
 </div>
-<div class="row"><select id="cat"><option>Business</option><option>Kshitij Solar</option><option>Personal</option><option>Payment</option><option>Meeting</option><option>Family</option></select><select id="pri"><option value="high">🔴 High</option><option value="normal" selected>🟡 Normal</option><option value="low">⚪ Low</option></select></div>
-<div class="row"><select id="repeat"><option value="">No Repeat</option><option value="daily">🔁 Daily - Auto Roz Banega</option><option value="weekly">🔁 Weekly - Auto Har Hafte</option></select><label style="display:flex;align-items:center;gap:6px;font-size:13px"><input type="checkbox" id="alarmOn" checked> ⏰ Auto Reminder</label></div>
-<textarea id="note" rows="1" placeholder="Note... (Optional)"></textarea>
-<button onclick="addTask()">+ ADD - AUTO REMINDER SET</button>
+<div class="row"><select id="cat"><option>Business / बिज़नेस</option><option>Kshitij Solar</option><option>Personal / व्यक्तिगत</option><option>Payment / पेमेंट</option><option>Meeting / मीटिंग</option><option>Family / परिवार</option></select><select id="pri"><option value="high">🔴 High / ज़रूरी</option><option value="normal" selected>🟡 Normal / सामान्य</option><option value="low">⚪ Low / कम</option></select></div>
+<div class="row"><select id="repeat"><option value="">No Repeat / No Repeat</option><option value="daily">🔁 Daily - Auto Roz / रोज़</option><option value="weekly">🔁 Weekly - Auto Har Hafte / हर हफ्ते</option></select><label style="display:flex;align-items:center;gap:6px;font-size:13px"><input type="checkbox" id="alarmOn" checked> ⏰ Auto Reminder / ऑटो रिमाइंडर</label></div>
+<textarea id="note" rows="1" placeholder="Note... / नोट... (Optional / ज़रूरी नहीं)"></textarea>
+<button onclick="addTask()">+ ADD / जोड़ें - AUTO REMINDER SET</button>
 </div>
-<div style="padding:0 12px;display:flex;gap:6px"><input id="search" placeholder="🔍 Search..." oninput="render()" style="flex:1;padding:10px;border-radius:10px;border:1px solid #ddd"><select id="fCat" onchange="render()"><option value="">All</option><option>Business</option><option>Kshitij Solar</option><option>Personal</option><option>Payment</option><option>Meeting</option><option>Family</option></select></div>
+<div style="padding:0 12px;display:flex;gap:6px"><input id="search" placeholder="🔍 Search... / खोजें..." oninput="render()" style="flex:1;padding:10px;border-radius:10px;border:1px solid #6B0F2A;color:#000"><select id="fCat" onchange="render()" style="color:#000"><option value="">All / सभी</option><option>Business</option><option>Kshitij Solar</option><option>Personal</option><option>Payment</option><option>Meeting</option><option>Family</option></select></div>
 <div class="list" id="list"></div>
-<div class="bottom"><button class="b1" onclick="exportExcel()">📊 Excel</button><button class="b2" onclick="backup()">💾 Backup</button><button class="b1" onclick="document.getElementById('file').click()">♻️ Restore</button><button class="b1" onclick="showSummary()">📋 Summary</button></div>
+<div class="bottom"><button class="b1" onclick="exportExcel()">📊 Excel / एक्सेल</button><button class="b2" onclick="backup()">💾 Backup / बैकअप</button><button class="b1" onclick="document.getElementById('file').click()">♻️ Restore / वापस लाएं</button><button class="b1" onclick="showSummary()">📋 Summary / सारांश</button></div>
 <input type="file" id="file" hidden accept=".json" onchange="restore(event)">
-<div class="modal" id="alarmModal"><div style="text-align:center"><div style="font-size:55px">⏰</div><b style="font-size:20px;color:#6B0F2A">AUTO REMINDER!</b><b id="alarmText"></b><small id="alarmSub" style="color:#666"></small><div style="background:#FFF3CD;padding:8px;border-radius:10px;font-size:13px">🤖 Auto Sound + Voice + Vibration</div><button onclick="alarmDone()" style="background:#1E9E62;color:#fff;border:none;padding:13px;border-radius:12px;font-weight:900">✅ AUTO DONE</button><button onclick="alarmSnooze()" style="background:#FFB703;border:none;padding:13px;border-radius:12px;font-weight:900">⏰ AUTO SNOOZE 10 MIN</button><button onclick="alarmTomorrow()" style="background:#eee;border:none;padding:13px;border-radius:12px">📅 AUTO KAL KARO</button></div></div>
-<div class="modal" id="editModal"><div><b>✏️ Edit - Reminder Auto Update Hoga</b><input id="eText"><input type="text" id="eDate" placeholder="DD/MM/YYYY" maxlength="10" oninput="formatDateInput(this)"><input type="time" id="eTime"><div class="row"><select id="eCat"><option>Business</option><option>Kshitij Solar</option><option>Personal</option><option>Payment</option><option>Meeting</option><option>Family</option></select><select id="ePri"><option value="high">High</option><option value="normal">Normal</option><option value="low">Low</option></select></div><textarea id="eNote" rows="2"></textarea><label><input type="checkbox" id="eAlarm" checked> ⏰ Auto Reminder ON/OFF</label><div class="row"><button onclick="saveEdit()" style="background:#6B0F2A;color:#fff;border:none;padding:12px;border-radius:10px;font-weight:900;flex:1">SAVE</button><button onclick="closeEdit()" style="background:#eee;border:none;padding:12px;border-radius:10px;flex:1">CANCEL</button></div></div></div>
-<div class="modal" id="sumModal"><div><b>📋 Auto Summary</b><div id="sumContent" style="max-height:300px;overflow:auto;font-size:14px"></div><button onclick="sumModal.style.display='none'" style="background:#6B0F2A;color:#fff;border:none;padding:12px;border-radius:10px">CLOSE</button></div></div>
+<div class="modal" id="alarmModal"><div style="text-align:center"><div style="font-size:55px">⏰</div><b style="font-size:20px;color:#6B0F2A">AUTO REMINDER! / ऑटो रिमाइंडर!</b><b id="alarmText"></b><small id="alarmSub" style="color:#333"></small><div style="background:#FFF3CD;padding:8px;border-radius:10px;font-size:13px;color:#000">🤖 Auto Sound + Voice + Vibration / ऑटो आवाज़ + वाइब्रेशन</div><button onclick="alarmDone()" style="background:#1E9E62;color:#fff;border:none;padding:13px;border-radius:12px;font-weight:900">✅ DONE / हो गया</button><button onclick="alarmSnooze()" style="background:#FFB703;color:#000;border:none;padding:13px;border-radius:12px;font-weight:900">⏰ SNOOZE 10 MIN / 10 मिनट बाद</button><button onclick="alarmTomorrow()" style="background:#eee;color:#000;border:none;padding:13px;border-radius:12px">📅 TOMORROW / कल करो</button></div></div>
+<div class="modal" id="editModal"><div><b>✏️ Edit / बदलें - Reminder Auto Update Hoga</b><input id="eText"><input type="text" id="eDate" placeholder="DD/MM/YYYY" maxlength="10" oninput="formatDateInput(this)"><input type="time" id="eTime"><div class="row"><select id="eCat"><option>Business</option><option>Kshitij Solar</option><option>Personal</option><option>Payment</option><option>Meeting</option><option>Family</option></select><select id="ePri"><option value="high">High / ज़रूरी</option><option value="normal">Normal / सामान्य</option><option value="low">Low / कम</option></select></div><textarea id="eNote" rows="2"></textarea><label><input type="checkbox" id="eAlarm" checked> ⏰ Auto Reminder ON/OFF / ऑटो रिमाइंडर</label><div class="row"><button onclick="saveEdit()" style="background:#6B0F2A;color:#fff;border:none;padding:12px;border-radius:10px;font-weight:900;flex:1">SAVE / सेव करें</button><button onclick="closeEdit()" style="background:#eee;color:#000;border:none;padding:12px;border-radius:10px;flex:1">CANCEL / रद्द करें</button></div></div></div>
+<div class="modal" id="sumModal"><div><b>📋 Auto Summary / ऑटो सारांश</b><div id="sumContent" style="max-height:300px;overflow:auto;font-size:14px;color:#000"></div><button onclick="sumModal.style.display='none'" style="background:#6B0F2A;color:#fff;border:none;padding:12px;border-radius:10px">CLOSE / बंद करें</button></div></div>
 <script>
-// ===== DATE FIX: DD/MM/YYYY =====
+let isHindi=true;
+function toggleLang(){isHindi=!isHindi;langBtn.innerText=isHindi?'🌐 Hindi / English':'🌐 English / हिंदी';alert(isHindi?'Hindi + English Mode ON Hai':'English + Hindi Mode ON Hai')}
 function toISO(ddmmyyyy){if(!ddmmyyyy)return '';let p=ddmmyyyy.split('/');if(p.length!=3)return '';return p[2]+'-'+p[1].padStart(2,'0')+'-'+p[0].padStart(2,'0')}
 function toDDMMYYYY(iso){if(!iso)return '';let p=iso.split('-');if(p.length!=3)return iso;return p[2]+'/'+p[1]+'/'+p[0]}
 function toDisplay(iso){if(!iso)return '';let d=new Date(iso+'T00:00:00');return d.toLocaleDateString('en-IN',{day:'2-digit',month:'short',year:'numeric'})}
@@ -135,21 +142,20 @@ function formatDateInput(el){let v=el.value.replace(/\D/g,'').slice(0,8);if(v.le
 function setDateToday(){taskDate.value=toDDMMYYYY(todayStr())}
 function setDateTomorrow(){taskDate.value=toDDMMYYYY(tomStr())}
 function setDateDayAfter(){let d=new Date();d.setDate(d.getDate()+2);taskDate.value=toDDMMYYYY(d.toISOString().slice(0,10))}
-
 let tasks=JSON.parse(localStorage.getItem('rp_tasks')||'[]');let tab='today';let editId=null;let currentAlarmId=null;let master=true;localStorage.setItem('rp_master','on');let selectedWork='';
 function todayStr(d){d=d||new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}function tomStr(){let d=new Date();d.setDate(d.getDate()+1);return todayStr(d)}
 todayDate.innerText=new Date().toLocaleDateString('en-IN',{weekday:'long',day:'2-digit',month:'long',year:'numeric'});taskDate.value=toDDMMYYYY(todayStr());
-function autoCarryForward(){let today=todayStr();let moved=0;tasks.forEach(t=>{if(!t.done && t.date < today && !t.autoMoved){t.date=today; t.autoMoved=true; t.note=(t.note? t.note+' | ':'')+'Auto: Kal se aaya'; moved++;}});if(moved>0){localStorage.setItem('rp_tasks',JSON.stringify(tasks));autoMsg.innerHTML=`🤖 Auto ON Hai: Kal ke ${moved} kaam Aaj me Auto aa gaye!`}else autoMsg.innerHTML=`🤖 Auto ON Hai • Sab Clear Hai ✅`;}
+function autoCarryForward(){let today=todayStr();let moved=0;tasks.forEach(t=>{if(!t.done && t.date < today && !t.autoMoved){t.date=today; t.autoMoved=true; t.note=(t.note? t.note+' | ':'')+'Auto: Kal se aaya / Auto from Yesterday'; moved++;}});if(moved>0){localStorage.setItem('rp_tasks',JSON.stringify(tasks));autoMsg.innerHTML=`🤖 Auto ON Hai: Kal ke ${moved} kaam Aaj me Auto aa gaye! / Yesterday's ${moved} tasks Auto moved to Today!`}else autoMsg.innerHTML=`🤖 Auto ON Hai • Sab Clear Hai ✅ / All Clear ✅`;}
 autoCarryForward();
-function updateMasterUI(){masterSwitch.className='switch '+(master?'on':'');masterStatus.innerText=master?'AUTO ON Hai • Sab Auto Bajega':'AUTO OFF Hai'}updateMasterUI();
+function updateMasterUI(){masterSwitch.className='switch '+(master?'on':'');masterStatus.innerText=master?'AUTO ON Hai / AUTO ON है':'AUTO OFF Hai'}updateMasterUI();
 function toggleMaster(){master=!master;localStorage.setItem('rp_master',master?'on':'off');updateMasterUI();render()}
-function onWorkChange(){let v=workDrop.value;if(v=='CUSTOM'){selectedWork='';taskInput.placeholder='Apna kaam likho...';taskInput.focus();return}if(!v){selectedWork='';return}let p=v.split('|');selectedWork=p[0];cat.value=p[1];pri.value=p[2];taskInput.placeholder='Kahan / Kiske liye?';taskInput.focus()}
-function quickFill(work,catName){selectedWork=work;cat.value=catName;workDrop.value='';taskInput.placeholder='Kahan? '+work+' - ';taskInput.focus()}
+function onWorkChange(){let v=workDrop.value;if(v=='CUSTOM'){selectedWork='';taskInput.placeholder='Apna kaam likho... / Write your work...';taskInput.focus();return}if(!v){selectedWork='';return}let p=v.split('|');selectedWork=p[0];let catMap={'Business':'Business / बिज़नेस','Kshitij Solar':'Kshitij Solar','Personal':'Personal / व्यक्तिगत','Payment':'Payment / पेमेंट','Meeting':'Meeting / मीटिंग','Family':'Family / परिवार'};cat.value=catMap[p[1]]||p[1];pri.value=p[2];taskInput.placeholder='Kahan / Kiske liye? / Where / For Whom?';taskInput.focus()}
+function quickFill(work,catName){selectedWork=work;let catMap={'Business':'Business / बिज़नेस','Kshitij Solar':'Kshitij Solar','Personal':'Personal / व्यक्तिगत','Payment':'Payment / पेमेंट','Meeting':'Meeting / मीटिंग','Family':'Family / परिवार'};cat.value=catMap[catName]||catName;workDrop.value='';taskInput.placeholder='Kahan? / Where? '+work+' - ';taskInput.focus()}
 function save(){localStorage.setItem('rp_tasks',JSON.stringify(tasks));render()}
 function setTab(t){tab=t;['tToday','tTom','tUp','tAll'].forEach(i=>document.getElementById(i).classList.remove('on'));if(t=='today')tToday.classList.add('on');if(t=='tomorrow')tTom.classList.add('on');if(t=='upcoming')tUp.classList.add('on');if(t=='all')tAll.classList.add('on');render()}
-function addTask(){let place=taskInput.value.trim();let finalText='';if(workDrop.value=='CUSTOM'){if(!place)return alert('Kaam likho');finalText=place}else if(selectedWork){finalText=selectedWork+(place?' - '+place:'')}else if(place){finalText=place}else return alert('Pehle Dropdown se Kaam chuno!');let iso=toISO(taskDate.value)||todayStr();tasks.unshift({id:Date.now(),text:finalText,cat:cat.value,pri:pri.value,date:iso,time:taskTime.value||'',note:note.value,repeat:repeat.value,alarm:true,pinned:false,done:false,reminded:false});taskInput.value='';note.value='';workDrop.value='';selectedWork='';taskDate.value=toDDMMYYYY(todayStr());save();alert('✅ Auto Set Ho Gaya! '+finalText+' • '+toDisplay(iso))}
+function addTask(){let place=taskInput.value.trim();let finalText='';if(workDrop.value=='CUSTOM'){if(!place)return alert('Kaam likho / Write work');finalText=place}else if(selectedWork){finalText=selectedWork+(place?' - '+place:'')}else if(place){finalText=place}else return alert('Pehle Dropdown se Kaam chuno! / First Select Work from Dropdown!');let iso=toISO(taskDate.value)||todayStr();tasks.unshift({id:Date.now(),text:finalText,cat:cat.value,pri:pri.value,date:iso,time:taskTime.value||'',note:note.value,repeat:repeat.value,alarm:true,pinned:false,done:false,reminded:false});taskInput.value='';note.value='';workDrop.value='';selectedWork='';taskDate.value=toDDMMYYYY(todayStr());save();alert('✅ Auto Set Ho Gaya! / Auto Set Done! '+finalText+' • '+toDisplay(iso))}
 function toggle(id){let t=tasks.find(x=>x.id==id);t.done=!t.done;if(t.done&&t.repeat){let nd=new Date(t.date);if(t.repeat=='daily')nd.setDate(nd.getDate()+1);if(t.repeat=='weekly')nd.setDate(nd.getDate()+7);tasks.push({...t,id:Date.now(),text:t.text,cat:t.cat,pri:t.pri,date:todayStr(nd),time:t.time,note:t.note,repeat:t.repeat,alarm:true,pinned:false,done:false,reminded:false})}save()}
-function del(id){if(confirm('Delete?')){tasks=tasks.filter(x=>x.id!=id);save()}}
+function del(id){if(confirm('Delete? / हटाएं?')){tasks=tasks.filter(x=>x.id!=id);save()}}
 function pin(id){let t=tasks.find(x=>x.id==id);t.pinned=!t.pinned;save()}
 function toggleAlarm(id){let t=tasks.find(x=>x.id==id);t.alarm=!t.alarm;t.reminded=false;save()}
 function openEdit(id){let t=tasks.find(x=>x.id==id);editId=id;eText.value=t.text;eDate.value=toDDMMYYYY(t.date);eTime.value=t.time||'';eCat.value=t.cat;ePri.value=t.pri;eNote.value=t.note||'';eAlarm.checked=t.alarm;editModal.style.display='flex'}
@@ -164,10 +170,10 @@ function alarmSnooze(){stopAlarmSound();let t=tasks.find(x=>x.id==currentAlarmId
 function alarmTomorrow(){stopAlarmSound();let t=tasks.find(x=>x.id==currentAlarmId);t.date=tomStr();t.reminded=false;alarmModal.style.display='none';save()}
 function checkAlarm(){if(!master)return;let cur=todayStr()+' '+new Date().toTimeString().slice(0,5);tasks.forEach(t=>{if(!t.done&&t.alarm&&!t.reminded&&t.time){if(cur>=t.date+' '+t.time){t.reminded=true;localStorage.setItem('rp_tasks',JSON.stringify(tasks));showAlarm(t)}}})}
 setInterval(checkAlarm,15000);checkAlarm();
-function showSummary(){let t=tasks.filter(x=>x.date==todayStr());sumContent.innerHTML=`<b>Total: ${t.length} • Done: ${t.filter(x=>x.done).length} • Pending: ${t.filter(x=>!x.done).length}</b><br><br>`+t.map(x=>`${x.done?'✅':'⬜'} ${x.text} ${x.time?'('+x.time+')':''} - ${x.cat} - ${toDisplay(x.date)}`).join('<br>');sumModal.style.display='flex'}
-function render(){let q=search.value.toLowerCase();let fc=fCat.value;let list=tasks.filter(t=>{if(fc&&t.cat!=fc)return false;if(q&&!t.text.toLowerCase().includes(q))return false;if(tab=='today')return t.date==todayStr();if(tab=='tomorrow')return t.date==tomStr();if(tab=='upcoming'){let diff=(new Date(t.date)-new Date(todayStr()))/86400000;return diff>=0&&diff<=7}return true});list.sort((a,b)=>{if(a.done!=b.done) return a.done-b.done; if(b.pinned!=a.pinned) return b.pinned-a.pinned; if(a.date!=b.date) return a.date.localeCompare(b.date); return (a.time||'99').localeCompare(b.time||'99')});let tt=tasks.filter(t=>t.date==todayStr());let dn=tt.filter(t=>t.done).length;let per=tt.length?Math.round(dn/tt.length*100):0;pText.innerText=`Aaj: ${dn}/${tt.length} Done`;pPer.innerText=per+'%';pBar.style.width=per+'%';let over=tasks.filter(t=>!t.done&&t.date<todayStr());overdueBox.innerHTML=over.length?`<div style="background:#FFE0E0;border:2px solid red;margin:12px;border-radius:12px;padding:12px;font-weight:700;color:#B00000">⚠️ ${over.length} Kaam OVERDUE!</div>`:'';
-let upcoming=tasks.filter(t=>!t.done&&t.alarm&&t.time&&(t.date+' '+t.time)>todayStr()+' '+new Date().toTimeString().slice(0,5)).sort((a,b)=>(a.date+' '+a.time).localeCompare(b.date+' '+b.time));nextReminder.innerText=upcoming.length?`⏰ Next Auto Reminder: ${upcoming[0].text} - ${toDisplay(upcoming[0].date)} ${upcoming[0].time}`:'⏰ Next Auto Reminder: Koi Reminder Set Nahi Hai';
-let el=list;el.innerHTML='';if(!list.length)el.innerHTML='<div style="text-align:center;padding:20px;color:#888">✨ Koi kaam nahi!</div>';list.forEach(t=>{let d=document.createElement('div');d.className='card '+(t.done?'done ':'')+t.pri+(t.pinned?' pinned':'');d.innerHTML=`<button class="tick" onclick="toggle(${t.id})">${t.done?'✓':''}</button><div style="flex:1"><b>${t.pinned?'📌 ':''}${t.text}</b><br><small>${t.cat} • ${toDisplay(t.date)} ${t.time?'⏰ '+t.time:''} ${t.repeat?'• 🔁 '+t.repeat:''}</small>${t.note?`<br><small style="color:#6B0F2A">📝 ${t.note}</small>`:''}<br><span class="badge">${t.pri}</span> <span class="badge" style="background:${t.alarm?'#D4FFD4':'#eee'}">${t.alarm?'🔔 Auto ON':'🔕 OFF'}</span></div><div style="display:flex;flex-direction:column;gap:5px"><button class="icobtn" onclick="toggleAlarm(${t.id})">🔔</button><button class="icobtn" onclick="openEdit(${t.id})">✏️</button><button class="icobtn" onclick="pin(${t.id})">📌</button><button class="icobtn" onclick="del(${t.id})">🗑️</button></div>`;el.appendChild(d)})}
+function showSummary(){let t=tasks.filter(x=>x.date==todayStr());sumContent.innerHTML=`<b>Total / कुल: ${t.length} • Done / हो गए: ${t.filter(x=>x.done).length} • Pending / बाकी: ${t.filter(x=>!x.done).length}</b><br><br>`+t.map(x=>`${x.done?'✅':'⬜'} ${x.text} ${x.time?'('+x.time+')':''} - ${x.cat} - ${toDisplay(x.date)}`).join('<br>');sumModal.style.display='flex'}
+function render(){let q=search.value.toLowerCase();let fc=fCat.value;let list=tasks.filter(t=>{if(fc&&t.cat!=fc)return false;if(q&&!t.text.toLowerCase().includes(q))return false;if(tab=='today')return t.date==todayStr();if(tab=='tomorrow')return t.date==tomStr();if(tab=='upcoming'){let diff=(new Date(t.date)-new Date(todayStr()))/86400000;return diff>=0&&diff<=7}return true});list.sort((a,b)=>{if(a.done!=b.done) return a.done-b.done; if(b.pinned!=a.pinned) return b.pinned-a.pinned; if(a.date!=b.date) return a.date.localeCompare(b.date); return (a.time||'99').localeCompare(b.time||'99')});let tt=tasks.filter(t=>t.date==todayStr());let dn=tt.filter(t=>t.done).length;let per=tt.length?Math.round(dn/tt.length*100):0;pText.innerText=`Aaj / Today: ${dn}/${tt.length} Done / हो गए`;pPer.innerText=per+'%';pBar.style.width=per+'%';let over=tasks.filter(t=>!t.done&&t.date<todayStr());overdueBox.innerHTML=over.length?`<div style="background:#FFE0E0;border:2px solid red;margin:12px;border-radius:12px;padding:12px;font-weight:700;color:#B00000">⚠️ ${over.length} Kaam OVERDUE! / काम बाकी है!</div>`:'';
+let upcoming=tasks.filter(t=>!t.done&&t.alarm&&t.time&&(t.date+' '+t.time)>todayStr()+' '+new Date().toTimeString().slice(0,5)).sort((a,b)=>(a.date+' '+a.time).localeCompare(b.date+' '+b.time));nextReminder.innerText=upcoming.length?`⏰ Next Auto Reminder / अगला रिमाइंडर: ${upcoming[0].text} - ${toDisplay(upcoming[0].date)} ${upcoming[0].time}`:'⏰ Next Auto Reminder: Koi Reminder Set Nahi Hai / कोई रिमाइंडर नहीं है';
+let el=list;el.innerHTML='';if(!list.length)el.innerHTML='<div style="text-align:center;padding:20px;color:#333">✨ Koi kaam nahi! / No Work! ✨</div>';list.forEach(t=>{let d=document.createElement('div');d.className='card '+(t.done?'done ':'')+t.pri+(t.pinned?' pinned':'');d.innerHTML=`<button class="tick" onclick="toggle(${t.id})">${t.done?'✓':''}</button><div style="flex:1"><b>${t.pinned?'📌 ':''}${t.text}</b><br><small>${t.cat} • ${toDisplay(t.date)} ${t.time?'⏰ '+t.time:''} ${t.repeat?'• 🔁 '+t.repeat:''}</small>${t.note?`<br><small style="color:#6B0F2A">📝 ${t.note}</small>`:''}<br><span class="badge">${t.pri}</span> <span class="badge" style="background:${t.alarm?'#D4FFD4':'#eee'}">${t.alarm?'🔔 Auto ON':'🔕 OFF'}</span></div><div style="display:flex;flex-direction:column;gap:5px"><button class="icobtn" onclick="toggleAlarm(${t.id})">🔔</button><button class="icobtn" onclick="openEdit(${t.id})">✏️</button><button class="icobtn" onclick="pin(${t.id})">📌</button><button class="icobtn" onclick="del(${t.id})">🗑️</button></div>`;el.appendChild(d)})}
 function exportExcel(){let rows=[['Date (DD/MM/YYYY)','Time','Task','Category','Priority','Auto Reminder','Status','Note']];tasks.forEach(t=>rows.push([toDDMMYYYY(t.date),t.time,t.text,t.cat,t.pri,t.alarm?'ON':'OFF',t.done?'Done':'Pending',t.note||'']));let csv=rows.map(r=>r.map(c=>'"'+c+'"').join(',')).join('\n');let b=new Blob([csv],{type:'text/csv'});let a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='RP-Daily-Mission-AUTO.csv';a.click()}
 function backup(){let b=new Blob([JSON.stringify(tasks)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='RP-Backup-'+todayStr()+'.json';a.click()}
 function restore(e){let f=e.target.files[0];let r=new FileReader();r.onload=()=>{tasks=JSON.parse(r.result);save()};r.readAsText(f)}
